@@ -1,7 +1,7 @@
 ### Hi there 👋
 
-- 🔭 I’m currently working on LLM and Natural Language Processing
-- 🌱 I’m currently learning LLM Fine Tuning
+- 🔭 I’m currently working on Agentic AI and End to End Agents.
+- 🌱 I’m currently learning Cost efficient way in Credits consumption
 - 🤔 I’m looking for help with Cloud and Docker
 - 💬 Ask me about Machine Learning and Data Science
 - ⚡ I love music. I'm always humming or singing a tune to myself, even if I don’t realize it. And I always have a song stuck in my head
